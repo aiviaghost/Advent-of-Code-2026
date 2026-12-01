@@ -1,0 +1,20 @@
+import math
+import re
+from collections import Counter, defaultdict
+from functools import cache, reduce
+from itertools import accumulate, combinations, product
+
+with open("input", "r") as f:
+    data = list(map(str.strip, f.readlines()))
+
+
+def solve_1():
+    pass
+
+
+def solve_2():
+    pass
+
+
+solve_1()
+solve_2()

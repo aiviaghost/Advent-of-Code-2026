@@ -4,6 +4,8 @@ from collections import Counter, defaultdict
 from functools import cache, reduce
 from itertools import accumulate, combinations, product
 
+INF = 10**18
+
 with open("input", "r") as f:
     data = list(map(str.strip, f.readlines()))
 
@@ -16,5 +18,6 @@ def solve_2():
     pass
 
 
-solve_1()
-solve_2()
+if __name__ == "__main__":
+    solve_1()
+    solve_2()

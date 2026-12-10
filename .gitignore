@@ -225,3 +225,6 @@ __marimo__/
 # Advent of Code
 .aoc_session
 day*/input
+
+# C++
+a.out
